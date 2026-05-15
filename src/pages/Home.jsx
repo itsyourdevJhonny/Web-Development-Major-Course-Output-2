@@ -60,14 +60,16 @@ function Home() {
 
       <section className="about-section" id="about">
         <div className="about-content">
-          <span>ABOUT US</span>
+          <span>ABOUT THIS COMPLIATION</span>
 
-          <h2>ReactJS Developers</h2>
+          <h2>TeamWork</h2>
 
           <p>
-            We create modern, interactive, and visually engaging web
-            applications using ReactJS, Framer Motion, and modern frontend
-            technologies.
+            This compilation presents the completed course requirements for
+            Application Developmemtn & Emerging Technologies. Each activity
+            demonstrates the practical application of development principles,
+            modern tools, and emerging technologies discussed throughout the
+            semester.
           </p>
         </div>
       </section>
