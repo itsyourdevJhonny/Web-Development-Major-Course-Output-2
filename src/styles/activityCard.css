@@ -1,0 +1,56 @@
+.activity-card {
+  position: relative;
+  overflow: hidden;
+  border-radius: 25px;
+  padding: 2rem;
+  background: rgba(255,255,255,0.05);
+  border: 1px solid rgba(255,255,255,0.08);
+  backdrop-filter: blur(12px);
+  transition: 0.4s ease;
+}
+
+.card-glow {
+  position: absolute;
+  width: 200px;
+  height: 200px;
+  background: rgba(139, 92, 246, 0.3);
+  border-radius: 50%;
+  filter: blur(80px);
+  top: -50px;
+  right: -50px;
+}
+
+.card-content {
+  position: relative;
+  z-index: 2;
+}
+
+.activity-number {
+  font-size: 4rem;
+  font-weight: bold;
+  color: rgba(255,255,255,0.08);
+}
+
+.activity-card h2 {
+  color: white;
+  margin: 1rem 0;
+}
+
+.activity-card p {
+  color: #cbd5e1;
+  line-height: 1.6;
+  margin-bottom: 1.5rem;
+}
+
+.activity-card button {
+  padding: 0.9rem 1.5rem;
+  border: none;
+  border-radius: 999px;
+  background: linear-gradient(
+    90deg,
+    #8b5cf6,
+    #3b82f6
+  );
+  color: white;
+  cursor: pointer;
+}

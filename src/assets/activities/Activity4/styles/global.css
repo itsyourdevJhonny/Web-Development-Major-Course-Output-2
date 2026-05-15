@@ -1,0 +1,292 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  scroll-behavior:smooth;
+}
+
+body{
+  font-family:Arial, Helvetica, sans-serif;
+  background:#020617;
+  color:white;
+}
+
+/* NAVBAR */
+
+.navbar{
+  position:fixed;
+  top:0;
+  width:100%;
+  padding:20px 8%;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  background:rgba(2,6,23,0.85);
+  backdrop-filter:blur(12px);
+  z-index:1000;
+  border-bottom:1px solid rgba(255,255,255,0.05);
+}
+
+.logo{
+  font-size:1.8rem;
+  font-weight:700;
+  color:#38bdf8;
+}
+
+.nav-links{
+  display:flex;
+  list-style:none;
+  gap:30px;
+}
+
+.nav-links a{
+  color:white;
+  text-decoration:none;
+  transition:0.3s;
+}
+
+.nav-links a:hover{
+  color:#38bdf8;
+}
+
+/* HERO */
+
+.hero{
+  min-height:100vh;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  text-align:center;
+  padding:0 8%;
+  background:
+  radial-gradient(circle at top left,#1e293b,#020617);
+}
+
+.hero-content{
+  max-width:850px;
+}
+
+.hero-content h1{
+  font-size:5rem;
+  margin-bottom:25px;
+  line-height:1.1;
+}
+
+.hero-content p{
+  color:#cbd5e1;
+  line-height:1.8;
+  font-size:1.1rem;
+}
+
+.hero-btn{
+  display:inline-block;
+  margin-top:35px;
+  padding:15px 40px;
+  background:linear-gradient(135deg,#38bdf8,#0ea5e9);
+  border-radius:14px;
+  text-decoration:none;
+  color:white;
+  font-weight:600;
+  transition:0.3s;
+}
+
+.hero-btn:hover{
+  transform:translateY(-5px);
+}
+
+/* FEATURES */
+
+.features{
+  padding:120px 8%;
+}
+
+.features h2{
+  text-align:center;
+  margin-bottom:60px;
+  font-size:2.8rem;
+}
+
+.feature-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+  gap:30px;
+}
+
+.feature-card{
+  background:#0f172a;
+  padding:35px;
+  border-radius:24px;
+  border:1px solid rgba(255,255,255,0.05);
+  transition:0.3s;
+}
+
+.feature-card:hover{
+  transform:translateY(-10px);
+}
+
+.feature-card h3{
+  margin-bottom:15px;
+}
+
+.feature-card p{
+  color:#cbd5e1;
+  line-height:1.7;
+}
+
+/* ANIME */
+
+.anime-section{
+  padding:120px 8%;
+}
+
+.anime-section h2{
+  text-align:center;
+  font-size:2.8rem;
+  margin-bottom:60px;
+}
+
+.anime-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
+  gap:35px;
+}
+
+.anime-card{
+  background:#0f172a;
+  border-radius:24px;
+  overflow:hidden;
+  transition:0.35s;
+  border:1px solid rgba(255,255,255,0.05);
+}
+
+.anime-card:hover{
+  transform:translateY(-10px) scale(1.02);
+}
+
+.anime-card img{
+  width:100%;
+  height:450px;
+  object-fit:cover;
+}
+
+.anime-content{
+  padding:25px;
+}
+
+.anime-top{
+  display:flex;
+  justify-content:space-between;
+  margin-bottom:18px;
+}
+
+.score{
+  color:#facc15;
+  font-weight:700;
+}
+
+.episodes{
+  color:#38bdf8;
+  font-weight:600;
+}
+
+.anime-content h3{
+  margin-bottom:12px;
+  line-height:1.4;
+}
+
+.anime-type{
+  color:#94a3b8;
+  margin-bottom:18px;
+}
+
+.anime-description{
+  color:#cbd5e1;
+  line-height:1.7;
+  margin-bottom:20px;
+}
+
+.genre-container{
+  display:flex;
+  flex-wrap:wrap;
+  gap:10px;
+}
+
+.genre{
+  padding:8px 14px;
+  border-radius:999px;
+  background:#1e293b;
+  font-size:0.9rem;
+}
+
+/* LOADING */
+
+.loading{
+  text-align:center;
+}
+
+.loader{
+  width:70px;
+  height:70px;
+  border:7px solid #1e293b;
+  border-top:7px solid #38bdf8;
+  border-radius:50%;
+  margin:auto;
+  animation:spin 1s linear infinite;
+}
+
+.loading p{
+  margin-top:20px;
+  color:#cbd5e1;
+}
+
+@keyframes spin{
+  to{
+    transform:rotate(360deg);
+  }
+}
+
+/* FOOTER */
+
+.footer{
+  padding:35px;
+  text-align:center;
+  background:#010409;
+  color:#94a3b8;
+  border-top:1px solid rgba(255,255,255,0.05);
+}
+
+/* RESPONSIVE */
+
+@media(max-width:768px){
+
+  .navbar{
+    flex-direction:column;
+    gap:20px;
+  }
+
+  .nav-links{
+    gap:15px;
+    flex-wrap:wrap;
+    justify-content:center;
+  }
+
+  .hero-content h1{
+    font-size:3rem;
+  }
+
+  .features h2,
+  .anime-section h2{
+    font-size:2.2rem;
+  }
+}
+
+@media(max-width:480px){
+
+  .hero-content h1{
+    font-size:2.3rem;
+  }
+
+  .hero-btn{
+    width:100%;
+  }
+}
